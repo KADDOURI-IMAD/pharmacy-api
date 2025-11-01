@@ -1,0 +1,14 @@
+{
+  "medicines": [
+    { "id": 1, "name": "Doliprane 1000mg", "price": 18.5, "pharmacy": "Pharmacie Ibn Sina - Casablanca" },
+    { "id": 2, "name": "Paracetamol 500mg", "price": 10.0, "pharmacy": "Pharmacie Al Amal - Fès" },
+    { "id": 3, "name": "Augmentin 1g", "price": 65.0, "pharmacy": "Pharmacie El Massira - Rabat" },
+    { "id": 4, "name": "Amoxicilline 500mg", "price": 28.0, "pharmacy": "Pharmacie Oued Eddahab - Marrakech" },
+    { "id": 5, "name": "Ibuprofène 400mg", "price": 22.0, "pharmacy": "Pharmacie El Yassir - Tanger" },
+    { "id": 6, "name": "Panadol Extra", "price": 25.0, "pharmacy": "Pharmacie Al Qods - Agadir" },
+    { "id": 7, "name": "Motilium 10mg", "price": 35.5, "pharmacy": "Pharmacie Ennakhil - Meknès" },
+    { "id": 8, "name": "Clamoxyl 1g", "price": 58.0, "pharmacy": "Pharmacie Hassan II - Casablanca" },
+    { "id": 9, "name": "Vitamin C 1000mg", "price": 14.0, "pharmacy": "Pharmacie Anfa - Casablanca" },
+    { "id": 10, "name": "Aspégic 1000mg", "price": 20.0, "pharmacy": "Pharmacie Atlas - Oujda" }
+  ]
+}
